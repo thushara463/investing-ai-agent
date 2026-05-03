@@ -1,0 +1,10 @@
+# Ignore sensitive or temporary files
+.env
+logs/
+*.log
+__pycache__/
+.DS_Store
+*.pyc
+
+# Optional: ignore old reports if you want (keep them for now)
+# reports/Daily_Report_*.md
